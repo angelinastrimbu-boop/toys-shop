@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Дитячі іграшки | Магазин</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            color: #333;
+        }
+        header {
+            background: #ff6f61;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .product {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .product img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+        .price {
+            font-size: 20px;
+            color: #ff6f61;
+            margin: 10px 0;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background: #ff6f61;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background: #e85a4f;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Магазин дитячих іграшок</h1>
+    <p>Безпечні, яскраві та улюблені іграшки для дітей</p>
+</header>
+
+<section>
+    <h2>Наші іграшки</h2>
+    <div class="products">
+
+        <div class="product">
+            <img src="https://via.placeholder.com/300x200" alt="Іграшка 1">
+            <h3>Мʼякий ведмедик</h3>
+            <p class="price">599 грн</p>
+            <a href="#" class="btn">Замовити</a>
+        </div>
+
+        <div class="product">
+            <img src="https://via.placeholder.com/300x200" alt="Іграшка 2">
+            <h3>Розвиваючий конструктор</h3>
+            <p class="price">799 грн</p>
+            <a href="#" class="btn">Замовити</a>
+        </div>
+
+        <div class="product">
+            <img src="https://via.placeholder.com/300x200" alt="Іграшка 3">
+            <h3>Машинка</h3>
+            <p class="price">399 грн</p>
+            <a href="#" class="btn">Замовити</a>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Чому обирають нас</h2>
+    <ul>
+        <li>✔ Безпечні матеріали</li>
+        <li>✔ Швидка доставка</li>
+        <li>✔ Гарантія якості</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2025 Магазин дитячих іграшок</p>
+</footer>
+
+</body>
+</html>
